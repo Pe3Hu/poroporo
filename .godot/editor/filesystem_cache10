@@ -1,0 +1,24 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1761157926
+::res://assets/::1761157892
+default_env.tres::Environment::-1::1690116911::0::1::::<><><>0<>0<><>::
+icon.png::CompressedTexture2D::2432420761471245026::1690116911::1759937149::1::::<><><>0<>0<>c11b2f5dcdc60942af8c06df30f4faad<>res://.godot/imported/icon.png-b6a7fb2db36edd3d95dc42f1dc8c1c5d.ctex::
+icon.svg::CompressedTexture2D::9162371498834860976::1690116911::1759937149::1::::<><><>0<>0<>3dbc4d50257955491e315c0d135259a7<>res://.godot/imported/icon.svg-56083ea2a1f1a4f1e49773bdc6d7826c.ctex::
+README.md::TextFile::-1::1690795285::0::1::::<><><>0<>0<><>::
+::res://assets/fonts/::1761157892
+dpcomic.ttf::FontFile::6772814810153296236::1075792158::1760499175::1::::<><><>0<>0<>9f9ea73d3f99ec3171a1b30bf4a7ec46<>res://.godot/imported/dpcomic.ttf-5547016ab0523683fcce5c60dc9302f7.fontdata::
+::res://entities/::1761157892
+global.gd::GDScript::5694458191357261245::1760489065::0::1::::<>Node<><>0<>0<><>::
+::res://entities/arena/::1761157892
+arena.gd::GDScript::23361942645844853::1761093024::0::1::::Arena<>StaticBody2D<><>0<>0<><>::
+arena.tscn::PackedScene::434783662882661311::1761093024::0::1::::<><><>0<>0<><>::uid://lk1ds56y3tp::::res://entities/arena/arena.gd<>uid://dmk0xhhemedcq::::res://entities/castle/castle.tscn
+::res://entities/castle/::1761157892
+castle.gd::GDScript::3620965689076590998::1761092971::0::1::::Castle<>StaticBody2D<><>0<>0<><>::
+castle.tscn::PackedScene::8023731329030284160::1761091071::0::1::::<><><>0<>0<><>::uid://brua1m51gn3a5::::res://entities/castle/castle.gd<>uid://bgqtx1iwvdyjw::::res://entities/unit/unit.tscn
+::res://entities/unit/::1761157892
+unit circle.gdshader::Shader::2192501870790113721::1761088671::0::1::::<><><>0<>0<><>::
+unit.gd::GDScript::1609468219266420785::1761091540::0::1::::Unit<>CharacterBody2D<><>0<>0<><>::
+unit.tscn::PackedScene::2841779864701954640::1761091695::0::1::::<><><>0<>0<><>::uid://w6vyavliraw4::::res://entities/unit/unit.gd<>uid://6icgkoieb74x::::res://entities/unit/unit circle.gdshader
+::res://entities/world/::1761157892
+world.gd::GDScript::4268530448360078491::1761089499::0::1::::World<>Node<><>0<>0<><>::
+world.tscn::PackedScene::8246655032211948728::1761089292::0::1::::<><><>0<>0<><>::uid://b12ycqhctu6gd::::res://entities/world/world.gd<>uid://ggu284dy2vhf::::res://entities/arena/arena.tscn

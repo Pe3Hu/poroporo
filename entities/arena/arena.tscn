@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://ggu284dy2vhf"]
+
+[ext_resource type="Script" uid="uid://lk1ds56y3tp" path="res://entities/arena/arena.gd" id="1_32pqm"]
+[ext_resource type="PackedScene" uid="uid://dmk0xhhemedcq" path="res://entities/castle/castle.tscn" id="2_va7q5"]
+
+[node name="Arena" type="StaticBody2D"]
+collision_mask = 0
+script = ExtResource("1_32pqm")
+castle_scene = ExtResource("2_va7q5")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(12, 12, 12, 626, 42, 603, 40, 34, 1108, 35, 1108, 594, 43, 602, 10, 627, 1135, 623, 1133, 12)
+
+[node name="Units" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Castles" type="Node2D" parent="."]
+unique_name_in_owner = true
